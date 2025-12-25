@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Sycamore Health Care Service</title>
+    <meta name="description" content="Explore our in-home care services, including day-to-day care, sleep-over care, and 24/7 live-in support, all tailored to your family's needs.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <style>
+        /* Styles specific to the services page cards */
+        .page-header {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .page-title {
+            font-size: 36px;
+            margin: 0 0 10px 0;
+        }
+        .page-subtitle {
+            opacity: 0.9;
+            font-size: 18px;
+        }
+        .page-content-section {
+            padding: 80px 0;
+            background-color: #fff;
+        }
+        .models-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .model-card-link {
+            text-decoration: none;
+            color: inherit;
+        }
+        .model-card {
+            background-color: var(--light-bg);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+        }
+        .model-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+        .model-icon {
+            font-size: 48px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        .model-title {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .model-hours {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        @media screen and (min-width: 768px) {
+            .page-header {
+                padding: 80px 20px;
+            }
+            .page-title {
+                font-size: 48px;
+            }
+            .models-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <a href="index.html" class="logo-link">
+            <img src="apple-touch-icon.png" alt="Sycamore Logo" class="header-logo">
+            <span>Sycamore Home Health Care</span>
+        </a>
+        <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+            <button class="hamburger" id="hamburger-menu" aria-label="Open Menu" aria-controls="nav-links" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Our Services</a></li>
+                <li><a href="families.html">For Families</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="booking.html" class="cta-button">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="section-container">
+                <h1 class="page-title">Our In-Home Care Services</h1>
+                <p class="page-subtitle">Tailored support designed to meet the unique needs of your loved ones.</p>
+            </div>
+        </section>
+        
+        <section class="page-content-section">
+            <div class="section-container">
+                <h2 class="section-title" data-aos="fade-up">Our Working Models</h2>
+                <div class="models-grid">
+                    <a href="day-to-day.html" class="model-card-link" data-aos="fade-up">
+                        <article class="model-card">
+                            <div class="model-icon"><i class="fas fa-sun"></i></div>
+                            <h3 class="model-title">Day-to-Day Services</h3>
+                            <p class="model-hours">8:00 AM - 6:00 PM</p>
+                            <p class="model-description">Comprehensive care and companionship during the daytime to support daily routines and activities.</p>
+                        </article>
+                    </a>
+                    <a href="sleep-over.html" class="model-card-link" data-aos="fade-up" data-aos-delay="100">
+                        <article class="model-card">
+                            <div class="model-icon"><i class="fas fa-moon"></i></div>
+                            <h3 class="model-title">Sleep Over Care</h3>
+                            <p class="model-hours">7:00 PM - 7:00 AM</p>
+                            <p class="model-description">Overnight assistance and supervision to ensure safety, comfort, and peace of mind.</p>
+                        </article>
+                    </a>
+                    <a href="live-in-care.html" class="model-card-link" data-aos="fade-up" data-aos-delay="200">
+                        <article class="model-card">
+                            <div class="model-icon"><i class="fas fa-home"></i></div>
+                            <h3 class="model-title">Live-In Care</h3>
+                            <p class="model-hours">24/7 Support</p>
+                            <p class="model-description">Continuous, around-the-clock care for those who need constant support at home.</p>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-column">
+                <img src="apple-touch-icon.png" alt="Sycamore Logo" class="footer-logo">
+                <p>Compassionate and personalized home care services in Ibadan, Nigeria.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <address>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 1/3 kola oladeji Avenue, Ibadan</p>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+2348038351696">+234 803 835 1696</a></p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:info.sycamore@yahoo.com">info.sycamore@yahoo.com</a></p>
+                </address>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="families.html">For Families</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="copyright-year"></span> Sycamore Home Health Care Service. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
